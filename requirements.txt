@@ -123,3 +123,24 @@ websockets==15.0.1
 yarl==1.22.0
 zipp==3.23.0
 zstandard==0.25.0
+# Core
+mcp>=0.4.0
+uvicorn>=0.27.0
+starlette>=0.36.0
+
+# Config & Validation
+pyyaml>=6.0
+pydantic>=2.5.0
+pydantic-core>=2.14.0
+
+# HTTP & Database
+requests>=2.31.0
+psycopg2-binary>=2.9.9; python_version >= "3.8"
+sqlalchemy>=2.0.0; python_version >= "3.8"
+
+# Rate Limiting
+slowapi>=0.1.9
+limits>=3.8.0
+
+# Optional: Redis for production rate limiting
+# redis>=5.0.0

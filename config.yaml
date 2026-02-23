@@ -1,0 +1,28 @@
+# config.yaml
+roles:
+  admin:
+    description: "Full access to all tools"
+    permissions: ["*"]
+  
+  developer:
+    description: "Can read/write files, run dev commands, use Ollama"
+    permissions:
+      - "file:*"
+      - "cmd:execute"
+      - "ollama:*"
+  
+  readonly:
+    description: "Read-only file access, no commands, no Ollama write"
+    permissions:
+      - "file:read"
+      - "ollama:read"
+  
+  agent_omega:
+    description: "Specialized agent: can generate with Ollama, read files"
+    permissions:
+      - "file:read"
+      - "ollama:generate"
+      - "ollama:read"
+
+# Optional: override command allowlist globally
+# cmd_allowlist_override: "python,python3,git,ollama"
