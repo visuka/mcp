@@ -1,0 +1,98 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# Environment variables
+# ==============================
+.env
+.env.*
+*.env
+
+# ==============================
+# IDE
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Jupyter
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# LangChain / LangGraph caches
+# ==============================
+.cache/
+lc_cache/
+langchain.db
+
+# ==============================
+# Vector DB / embeddings
+# ==============================
+chroma/
+chromadb/
+*.sqlite3
+
+# ==============================
+# Model artifacts
+# ==============================
+models/
+*.gguf
+*.bin
+*.pt
+*.safetensors
+
+# ==============================
+# Ollama (if storing locally)
+# ==============================
+ollama/
+
+# ==============================
+# Node (if frontend included)
+# ==============================
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ==============================
+# Coverage / Testing
+# ==============================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.bak
